@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Ders Takip</title>
+<meta name="claude:search" content="Ders Takip: günlük ders çalışma defteri. Her ders ayrı sekmede, her gün için çözülen soru sayısı ve ders notları girilir. Son 60 günün kayıtları saklanır. Beyaz, siyah beyaz sade arayüz, 4 haneli şifre.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ders Takip">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACQ0lEQVR42u3dy27qMBRA0dji/385HXRYqVDVds5jrfFtLzFbxxBCel0AAAAAAAAAAAAAAAAAAAAAAAAcMJof/33fbxZo9F2iqYz//xuTo10WRkjryYE41uwUDfeXqQx9iANxIA7EgTgIqdGJnYXvNZqcEBuaUEm7OA6fkyhZyZCFRFrEEeQMZplEhiwkUjaO4J93pE5kKqP5Iyw4OdItesYRMpXhMdeJI++gzjftLK4tJv3kqHQVVpZjmVbTESWOo+qVm/GPa1pBR5cyjg5Xe0c+RleCkTCOPl8SCXuk03o53kxx9Pxie8Cj9pqDPHF0vh9GtGOfVscK2FbIHIexEW0dTA7Cx2FsBFwNk4PYcRgbMdfE5CBwHMZG2JUxORAH6eKwp0ReH5MDcZArDntK8FUyORAH4kAclI7Dq9H4a2VyIA7EgTgQB+Igpu23tfOWde/zt/PGhEMWEjm9rSjjpE2rPZWhj3NxKKNMH1MZ+vBWlkfjMDaKDQ+TA3EgDsSBOBAH9eMo9pfck1r4LJgcnIrD8CgzNrZMDn3UKGPXtqKPAmVsfM2hj+xlXK4hlQUAAAAAAAAAAGk8f0+wn5erfH59kJ/9/ln3BOP0ar9kUamP6F9NoAz3BLO/HIlDGcX6sK0gDsSBOBAHj3qlfvRPvT9q8v+aHIgDcSAOTlj5IZ7T51Ge1EWfzZociANxIA7EgTgQB+JAHIjjD9xqOYK4f4xHH2XKsK3wa2qbfq8P4VLPjL2Tw/6SvQwAAAAAAAAAACCPL9UKDk0jFnELAAAAAElFTkSuQmCC">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="lock"><svg width="56" height="56" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#000"/><g transform="translate(0,-3)"><path d="M8 22a10 10 0 0 1 20 0z" fill="#fff"/><rect x="16" y="10" width="4" height="9" rx="1.5" fill="#fff"/><rect x="5" y="22" width="26" height="4" rx="2" fill="#fff"/></g><rect x="5" y="26.5" width="26" height="6" rx="1.5" fill="#fff"/><path d="M9 26.5v3M13 26.5v2M17 26.5v3M21 26.5v2M25 26.5v3M29 26.5v2" stroke="#000" stroke-width="1.2"/></svg><h1 style="margin-top:12px">Ders Takip</h1><div class="mu" style="margin-top:6px">4 haneli şifreyi girin</div><div class="dots" id="dots"></div><div class="mu" id="lm" style="min-height:20px"></div><div class="pad" id="pad"></div></div>
+<header><h1><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#000"/><g transform="translate(0,-3)"><path d="M8 22a10 10 0 0 1 20 0z" fill="#fff"/><rect x="16" y="10" width="4" height="9" rx="1.5" fill="#fff"/><rect x="5" y="22" width="26" height="4" rx="2" fill="#fff"/></g><rect x="5" y="26.5" width="26" height="6" rx="1.5" fill="#fff"/><path d="M9 26.5v3M13 26.5v2M17 26.5v3M21 26.5v2M25 26.5v3M29 26.5v2" stroke="#000" stroke-width="1.2"/></svg>Ders Takip</h1><button class="ib" id="menu" aria-label="Ders ayarları">⋯</button></header>
+<div class="tabs" id="tabs"></div>
+<div id="app"></div>
+
+<div class="modal" id="modal"><div class="box" id="box"></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
